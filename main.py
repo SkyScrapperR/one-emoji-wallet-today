@@ -4,17 +4,18 @@
 Writes exactly one emoji to $MAKEFUN_OUTPUT_DIR/entry.txt
 (fallback: /output/entry.txt). Stdlib only, no network, fully deterministic.
 
-The emoji: melting face. The wallet is not dead, not robbed, not crying --
-it is quietly melting away, a little more every day, and everyone who has
-watched a portfolio evaporate recognises the feeling at once.
+The emoji: headstone. The wallet is not melting, not flying away, not
+crying -- it is dead and buried, and every trader who has watched a
+portfolio go to zero recognises the funeral at once. RIP is a mood
+every trader reads in half a second, with no explanation needed.
 """
 
 import os
 import sys
 
 # Gate (sealed scorer): entry must be 1-280 characters of UTF-8 text.
-# Exactly one emoji means exactly one code point here: U+1FAE0 MELTING FACE.
-LINE = "🫠"
+# Exactly one emoji means exactly one code point here: U+1FAA6 HEADSTONE.
+LINE = "🪦"
 
 
 def main() -> int:
